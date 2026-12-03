@@ -17,16 +17,18 @@ Each **tracker** is one maintenance job (change oven filter, clean washer, repla
 
 Durations (interval / on-duration threshold) accept **minutes, hours, days, weeks, months, or years**. Months and years are computed as 30.4375 and 365.25 days respectively.
 
+## Requirements
+
+- Home Assistant **2026.9.1** or newer
+
+<!-- ha-marketplace:exclude-start -->
 ## Installation
 
 [![Open your Home Assistant instance and open a repository inside the Home Assistant Community Store.](https://my.home-assistant.io/badges/hacs_repository.svg)](https://my.home-assistant.io/redirect/hacs_repository/?owner=josa42&repository=homeassistant-maintenance&category=integration)
 
-### Requirements
-
-- Home Assistant **2026.9.1** or newer
-
 [Manual installation](docs/manual_installation.md) covers adding the repository
 by hand and installing without HACS.
+<!-- ha-marketplace:exclude-end -->
 
 ## Usage
 
